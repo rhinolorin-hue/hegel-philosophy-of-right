@@ -1,5 +1,7 @@
 # I Studied Hegel’s *Philosophy of Right* and, to My Surprise, Found Not a Single Error
 
+**AI assistance.** I used ChatGPT and Codex to help draft the commentary, develop the Lean formalizations, and prepare the verification materials.
+
 **In the final proof files, Lean 3.42.1 accepted 231 named theorems with zero errors and zero warnings in the combined run.** The number tells you what the proof checker accepted. Whether I have understood Hegel is a question you can press on every page.
 
 [Read the comparison](Comparison.md) · [Browse all 231 proofs](Proofs.md) · [Inspect the run](Verification.txt) · [Check the sources](Sources.md)
