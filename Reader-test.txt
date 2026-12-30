@@ -1,0 +1,14 @@
+start §67 · An hour or a lifetime? | Philosophy of Right 94
+search T135 False []
+search §360 False []
+search RY18 False []
+search V20 False []
+search FN09 False []
+search ER12 False []
+1360 [0, 0, 0, 0, 0]
+1024 [0, 0, 0, 0, 0]
+790 [0, 0, 0, 0, 0]
+390 [0, 0, 0, 0, 0]
+320 [0, 0, 0, 0, 0]
+scans, passages, proofs, notes, faults [380, 380, 231, 22] []
+PASS. Verified all nine source views, 633 routes and 380 local images. No network requests or JS errors.

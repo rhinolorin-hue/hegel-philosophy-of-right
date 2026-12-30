@@ -1,0 +1,232 @@
+﻿编号,分册,Lean 声明,中文释义,内核检查,公理依赖,源码相对路径,起行,声明所在文件 SHA-256,原节局部重构,原节模型对照
+T001,主包,Will.difference,若选择能够改变许可范围，规则标识就不可能始终相同。,通过,no axioms,06_社区复核/Right.lean,19,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§91 §106 §162 §194 §206 §260 §266
+T002,主包,Will.abundance,全部行动都可达，仍可能既不能换规则也不能改变许可范围。,通过,no axioms,06_社区复核/Right.lean,25,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§15,§13
+T003,主包,Will.formal_change,规则标识可换而许可范围不变。,通过,no axioms,06_社区复核/Right.lean,33,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,V3 §16 §138 §249 §288 §300
+T004,主包,Will.nonmonotone,逐项放宽且至少多放一项，也可能消除原有的改变许可范围的能力。,通过,no axioms,06_社区复核/Right.lean,40,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§15,§6 §139 §274
+T005,主包,Will.unchanged,不能改变许可范围，等价于任意两次选择对应的许可逐项相同。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,55,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§14 §152 §207
+T006,主包,Standing.reciprocal,资格域内全体承认，推出任意两名合资格者互认。,通过,no axioms,06_社区复核/Right.lean,78,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§36,§71
+T007,主包,Standing.unilateral,人人自认加一次单向承认，仍不足以得到双方互认。,通过,no axioms,06_社区复核/Right.lean,82,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§36,
+T008,主包,Standing.thin_domain,封闭的资格域可以在内部全认，同时排除域外的人。,通过,no axioms,06_社区复核/Right.lean,86,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,V6 §2 §57 §71 §92 §206 §220 §237 §252 §301 §331 §357
+T009,主包,Standing.total_iff,在域内全认且封闭的条件下，全域承认当且仅当人人都合资格。,通过,no axioms,06_社区复核/Right.lean,91,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§36,§153 §303
+T010,主包,Standing.left_adj,沿记录映射作存在量化，是谓词拉回的左伴随。,通过,no axioms,06_社区复核/Right.lean,101,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§215
+T011,主包,Standing.right_adj,沿记录映射作全称量化，是谓词拉回的右伴随。,通过,no axioms,06_社区复核/Right.lean,108,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§215
+T012,主包,Standing.criterion,一项待遇能由记录读出，当且仅当同记录中一人满足即全部满足。,通过,no axioms,06_社区复核/Right.lean,117,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§58 §78 §87 §192 §215 §222 §265 §319 §349
+T013,主包,Standing.two_files,记录将两人完全合并时，不能读出恰好使一人合格的条件。,通过,no axioms,06_社区复核/Right.lean,126,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§51 §176 §227 §240 §283 §335
+T014,主包,Standing.disclosed_exclusion,完整记录足以读出一项排除某人的资格规则。,通过,no axioms,06_社区复核/Right.lean,133,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§212,§35 §89 §254 §291
+T015,主包,Title.convey,有效处分将目标物的权属交给买受人。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,153,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§72 §79 §217,§40 §53 §65 §71 §88 §164
+T016,主包,Title.frame,无论处分是否有效，非目标物的权属保持不变。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,156,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§72 §217,§45 §208
+T017,主包,Title.refusal,不符合有效条件的操作不改变权属表。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,163,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§66 §74,§88
+T018,主包,Title.consent_gap,卖方拥有、双方同意且手续完备，仍可因不可让与而不发生转移。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,165,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§66,§43 §75 §77 §175
+T019,主包,Title.double_sale,有效卖给别人以后，同一原主立即再售同一物不产生新的转移。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,173,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§79,§50 §84
+T020,主包,Title.preserves_validity,一笔操作不改变另一物上处分的有效性。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,181,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§217,§80
+T021,主包,Title.commute,分别针对不同物的两次操作交换顺序，最终权属表相同。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,185,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§217,§76
+T022,主包,Hours.reserved_time,若存在所有契约都留下的时刻，每份契约必各自留有时刻。,通过,no axioms,06_社区复核/Right.lean,213,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§67,§80 §205
+T023,主包,Hours.aggregate,覆盖全部时刻等价于不存在共同留下的时刻。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,216,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§67,§122 §223 §356
+T024,主包,Hours.two_shifts,有两份各自受限、合起来却占满时间的契约。,通过,no axioms,06_社区复核/Right.lean,223,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§67,
+T025,主包,Hours.subdivision,在每一时刻是否售出不变的前提下，拆约不影响全时覆盖。,通过,no axioms,06_社区复核/Right.lean,229,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§67,
+T026,主包,Hours.split_holders,时刻全被售出，仍可没有一个持有人掌握全部时刻。,通过,no axioms,06_社区复核/Right.lean,236,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§67,
+T027,主包,Hours.each_stage,示例中的每个阶段都存在可用时刻。,通过,no axioms,06_社区复核/Right.lean,247,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§310
+T028,主包,Hours.no_permanent,同一示例中没有在每个阶段都可用的时刻。,通过,no axioms,06_社区复核/Right.lean,248,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§22 §253 §310
+T029,主包,Hours.falling,示例的可用时刻集合随阶段单调收缩。,通过,no axioms,06_社区复核/Right.lean,250,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T030,主包,Hours.exhaustion,单调收缩且每个时刻终会消失，则任一有限清单终被耗尽。,通过,no axioms,06_社区复核/Right.lean,255,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T031,主包,Hours.bounded,单调收缩且同一有限清单每期均有可用项，则有一项始终可用。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,272,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§149 §310
+T032,主包,Hours.changing,撤销单调条件后，有限范围内每期有空也不保永久有空。,通过,no axioms,06_社区复核/Right.lean,284,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T033,主包,Assembly.last_start,若有最晚起点且连续时段两两相交，该起点可供全体会面。,通过,no axioms,06_社区复核/Right.lean,300,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T034,主包,Assembly.extremum,给定起点函数，有限表连同初选者的起点有可达到的上界。,通过,no axioms,06_社区复核/Right.lean,307,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T035,主包,Assembly.interval_test,非空有限名册中，离散连续时段两两相交恰好等于全体有约。,通过,no axioms,06_社区复核/Right.lean,320,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§308,§205
+T036,主包,Assembly.fragmented,碎片时段可两两有约却没有全员会议时间。,通过,no axioms,06_社区复核/Right.lean,332,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§308,§154
+T037,主包,Positions.correlate,对向的请求权与义务在本模型中按定义对应。,通过,no axioms,06_社区复核/Right.lean,360,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§38 §94 §100 §148 §155 §174 §219 §261 §293 §333
+T038,主包,Positions.contrary,省略行动的自由与对方不具有相应请求权等价。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,362,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§38
+T039,主包,Positions.vacuity,没有任何合格情形时，作为与不作为两种义务可同时空真。,通过,no axioms,06_社区复核/Right.lean,370,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§134 §135 §330
+T040,主包,Positions.live,至少有一种合格情形时，上述两种相反的义务不能同时成立。,通过,no axioms,06_社区复核/Right.lean,373,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§135
+T041,主包,Positions.immunity,免受对方改变其地位，等价于对方不具有这种改变权能。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,381,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§61 §70 §86 §94 §275 §277 §282 §285 §329
+T042,主包,Positions.liberty_without_power,有合格情形、有合法转移且有不做的自由，仍可没有改变对方地位的权能。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,388,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§38 §48 §155 §284 §293
+T043,主包,Accountability.widen,基于知情的归责蕴含基于知情或可预见的较宽归责。,通过,no axioms,06_社区复核/Right.lean,408,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§117,
+T044,主包,Accountability.difference,宽归责标准确实比知情标准多收入一些案件。,通过,no axioms,06_社区复核/Right.lean,410,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§117,§81 §107 §116 §225 §344
+T045,主包,Accountability.accident,具有因果贡献仍可不满足宽归责标准。,通过,no axioms,06_社区复核/Right.lean,412,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§115,§110 §118
+T046,主包,Accountability.unseen_excuse,仅凭因果、知情、可预见三栏，任何判定函数都无法恢复含免责栏的标准。,通过,no axioms,06_社区复核/Right.lean,416,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§226,§103 §113 §120 §132
+T047,主包,Accountability.allowed_without_consent,危险严重、别无他法、损失有限且不危及另一生命，模型准许无同意的例外。,通过,no axioms,06_社区复核/Right.lean,433,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§127,
+T048,主包,Accountability.two_lives,涉及另一生命时，模型不准许无同意的例外。,通过,no axioms,06_社区复核/Right.lean,436,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§127,§323
+T049,主包,Accountability.consent_incomplete,两项规则可在同意时一律放行，在普通案件一致，在紧急案件分歧。,通过,no axioms,06_社区复核/Right.lean,441,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§127 §128,§30 §126
+T050,主包,Accountability.scale_gap,两种不同的负担都可以符合弱恢复标准。,通过,no axioms,06_社区复核/Right.lean,456,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§101 §214,§93 §97 §99 §218
+T051,主包,Household.standing_split,固定分工能满足两期照护和公共参与的排班要求。,通过,no axioms,06_社区复核/Right.lean,470,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§166,§149 §264 §307 §325
+T052,主包,Household.rotation,轮流分工也能满足同一套排班要求。,通过,no axioms,06_社区复核/Right.lean,477,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§166,§31 §151 §177
+T053,主包,Household.anonymous,若资料不随换名改变而人选没有不动点，就没有随换名而换名的单值选择器。,通过,no axioms,06_社区复核/Right.lean,487,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§171 §292,§165
+T054,主包,Household.identical_record,把两人写成一模一样的单项记录，不可能对称地选出一人。,通过,no axioms,06_社区复核/Right.lean,493,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§171,§156 §159
+T055,主包,Household.rotate_with_memory,记录上次人选后，可以兼顾交替和对换姓名时的对称。,通过,no axioms,06_社区复核/Right.lean,496,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§171 §292,§280 §306
+T056,主包,Supply.append,相接的两段依赖路径可以拼成一条路径。,通过,no axioms,06_社区复核/Right.lean,512,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§198,§182 §191 §332
+T057,主包,Supply.propagate,能维持自身的系统也包含从其中任一点可达的全部必需点。,通过,no axioms,06_社区复核/Right.lean,523,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§183,§130 §208 §235
+T058,主包,Supply.cut,能否维持恰由沿依赖路径可达的全部基础条件决定。,通过,no axioms,06_社区复核/Right.lean,531,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§183,§23 §145 §169 §229 §237
+T059,主包,Supply.fixed,所有能维持的节点构成运转算子的一个不动点。,通过,no axioms,06_社区复核/Right.lean,540,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§183,§199 §256 §266 §269 §286
+T060,主包,Supply.dependency_test,只撤去一处基础条件时，起点无法维持恰因能到达该处。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,550,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§198,§181 §189 §195 §238
+T061,主包,Supply.cold,循环依赖可能处处可自持，从空系统启动却永远不能运转。,通过,no axioms,06_社区复核/Right.lean,565,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,V8 §32 §199 §236 §269
+T062,主包,Supply.relax,减少必需环节不会破坏原有的自持可能。,通过,no axioms,06_社区复核/Right.lean,576,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§286
+T063,主包,Stock.gap,原有过剩而新增购买不大于新增生产，过剩仍在。,通过,no axioms,06_社区复核/Right.lean,586,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§245,
+T064,主包,Stock.reversal,新增购买超过新增生产时，能构造增产却消除过剩的例子。,通过,no axioms,06_社区复核/Right.lean,593,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§245,
+T065,主包,Stock.equal_totals,总量相同的两种分配可在是否人人达标上不同。,通过,no axioms,06_社区复核/Right.lean,608,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§49 §123 §200 §244 §299
+T066,主包,Stock.affluence,总量更高的分配仍可能让部分人跌破原有门槛。,通过,no axioms,06_社区复核/Right.lean,613,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§243,§185 §241
+T067,主包,Stock.expand,全体达标当且仅当域内和域外两组各自全员达标。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,623,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§246,§248 §332 §336 §356
+T068,主包,Slots.insert_onto,一个域去掉一点后若自单射皆满，加回这一点仍有该性质。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,647,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T069,主包,Slots.finite_onto,受有限清单覆盖的域上的自单射必为满射。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,684,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T070,主包,Slots.shortage,有限域中出现席位短缺的见证，就不可能有完整匹配。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,702,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§134 §150 §221 §232
+T071,主包,Slots.seed,已经为其余人配好席位时，待加入者本身属于可达集。,通过,no axioms,06_社区复核/Right.lean,731,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T072,主包,Slots.assign,把一席空缺给合资格者，可以在相应子域得到新的匹配。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,738,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T073,主包,Slots.blocked,若全域不可匹配，可达群体的邻席必已被占。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,757,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T074,主包,Slots.reach_owner,可达者邻席上的原占有人也在可达集内。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,768,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T075,主包,Slots.extend,若无短缺见证，缺一人的匹配可以改排成完整匹配。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,794,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T076,主包,Slots.no_shortage,有限名册和非空席位类型下，无短缺即可构造完整匹配。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,814,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T077,主包,Slots.hall,霍尔条件的本书表述。在所列有限性与非空假设下，存在完整匹配当且仅当没有短缺见证。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,832,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§221 §230 §239
+T078,主包,Slots.single_slot,两人一席，每人都有可选项却不能同时各占一席。,通过,no axioms,06_社区复核/Right.lean,838,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§49 §125 §230
+T079,主包,Public.common_plan,按公开记录统一分配的保证，等价于各实际记录都能找到对同记录所有情形安全的方案。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,862,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§242
+T080,主包,Public.public_hall,有限覆盖且席位类型非空时，逐一检查实际记录对应的共同边图是否短缺即可判定保障。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,878,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§252 §290
+T081,主包,Public.group_intersection,固定成员的群体全可用条件同按记录求共同可用边可以交换次序。,通过,no axioms,06_社区复核/Right.lean,891,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§8 §24 §290
+T082,主包,Public.refine_record,细记录能还原粗记录时，原有的分配保证仍然成立。,通过,no axioms,06_社区复核/Right.lean,897,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§144 §222 §295 §315
+T083,主包,Public.extra_options,只增添可用边不损及既有分配保证。,通过,no axioms,06_社区复核/Right.lean,905,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T084,主包,Public.full_record,示例中保留完整世界标识可以保障匹配。,通过,no axioms,06_社区复核/Right.lean,917,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T085,主包,Public.lost_record,同一示例抹去世界标识，不能保障匹配。,通过,no axioms,06_社区复核/Right.lean,923,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§60 §283 §289 §296
+T086,主包,Public.hindsight,逐个世界在事后都找得到完整安排。,通过,no axioms,06_社区复核/Right.lean,934,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§236
+T087,主包,Public.irrevocable,同一例子中没有一种不可撤回的第一步可在所有世界完成安排。,通过,no axioms,06_社区复核/Right.lean,936,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T088,主包,Public.staging,允许在所列条件下调整第一步，就有可继续完成的安排。,通过,no axioms,06_社区复核/Right.lean,940,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T089,主包,Choice.rank_order,用自然数打分给出的严格小于关系满足这里要求的严格性。,通过,no axioms,06_社区复核/Right.lean,969,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T090,主包,Choice.profile,给出的两份打分表确有产生冲突的四项排序。,通过,no axioms,06_社区复核/Right.lean,972,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§316
+T091,主包,Choice.impossible,该偏好组合下，严格性、帕累托条件和两项个人决定权不能兼得。,通过,no axioms,06_社区复核/Right.lean,976,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§258 §320
+T092,主包,Choice.drop_second,放开第二人的指定权，可同时保住严格性、帕累托条件和第一人的指定权。,通过,no axioms,06_社区复核/Right.lean,983,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T093,主包,Choice.drop_first,放开第一人的指定权，可同时保住严格性、帕累托条件和第二人的指定权。,通过,no axioms,06_社区复核/Right.lean,988,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T094,主包,Choice.drop_pareto,放开帕累托条件，可同时保住严格性和两项个人决定权。,通过,no axioms,06_社区复核/Right.lean,997,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T095,主包,Voice.preserve,两次处理各自不合并不同输入，串联起来仍能保留区别。,通过,no axioms,06_社区复核/Right.lean,1013,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§302
+T096,主包,Voice.loss,第一步已经合并不同输入，之后只靠其输出无法恢复区别。,通过,no axioms,06_社区复核/Right.lean,1015,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§112 §228 §251 §302 §311 §312 §348
+T097,主包,Voice.restore,若能从记录还原输入，记录一定保留了输入间的差别。,通过,no axioms,06_社区复核/Right.lean,1017,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§295 §309
+T098,主包,Voice.archive_gap,档案可以完整保留意见，而最后决定对意见的变化毫无反应。,通过,no axioms,06_社区复核/Right.lean,1024,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§314,§255 §264 §309
+T099,主包,Voice.robust,可按记录统一行动，等价于每个记录值都有一个适用于该值所有输入的行动。,通过,classical.choice,06_社区复核/Right.lean,1036,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T100,主包,Voice.simple_works,记录虽丢失区别，仍可能有一个对所有输入都合适的答复。,通过,no axioms,06_社区复核/Right.lean,1045,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T101,主包,Voice.pairs_fail,每两种输入都有共同行动，三种输入共享同一记录时仍可能无解。,通过,no axioms,06_社区复核/Right.lean,1050,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§297 §304
+T102,主包,Voice.distinguish,若必须逐人给出对应答复，保留输入可行，完全抹平输入不可行。,通过,no axioms,06_社区复核/Right.lean,1060,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T103,主包,History.accumulate,每个相邻时期都不倒退，便可把这个关系传给任意两个有先后的时期。,通过,no axioms,06_社区复核/Right.lean,1077,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§342,§170
+T104,主包,History.local_only,保障从不收缩，仍可能有人永远在外。,通过,no axioms,06_社区复核/Right.lean,1083,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§342,
+T105,主包,History.open_horizon,无限域可逐期扩张、人人终被纳入，却始终没有全体到齐的时刻。,通过,no axioms,06_社区复核/Right.lean,1087,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§342,
+T106,主包,History.finite_arrival,不倒退且人人终将被纳入，任一有限名单终能全员到齐。,通过,no axioms,06_社区复核/Right.lean,1092,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T107,主包,History.fixed_population,加上固定有限人口覆盖，便存在一个全体到齐的时刻。,通过,no axioms,06_社区复核/Right.lean,1107,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§360
+T108,主包,History.incomparable,两种覆盖范围可彼此都不包含。,通过,no axioms,06_社区复核/Right.lean,1112,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§17 §346 §347 §358
+T109,主包,History.undecided,任意一段有限记录可以向后接上始终相反的两种延续。,通过,no axioms,06_社区复核/Right.lean,1117,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,V15 V19 §216 §318 §343 §350
+T110,主包,History.crossing,人人受尊重且每群有成员，再加成员地位传递原则，推出各群享有平等地位。,通过,no axioms,06_社区复核/Right.lean,1132,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§209 §351,§57 §338
+T111,主包,History.sorts,若拿掉传递原则，人人受尊重与群体地位不等可以同时成立。,通过,no axioms,06_社区复核/Right.lean,1137,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§209 §351,§248 §259 §331
+T112,主包,History.survivors,两个历史可以有相同终局，而在是否始终保障全员上给出相反答案。,通过,no axioms,06_社区复核/Right.lean,1148,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§64 §298 §324 §340 §341 §345 §350 §360
+T113,主包,Renew.largest,所有能受到保护的状态合起来，自身仍构成受保护的集合。,通过,no axioms,06_社区复核/Right.lean,1187,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T114,主包,Renew.policy_iff,席位类型非空时，状态可保持安全，恰好等于存在可维持的选择策略。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1193,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T115,主包,Renew.renewed_hall,变化不依赖分配且申请人受有限表覆盖时，在每个可达点按实际记录检查共同边上的霍尔条件就够了。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1216,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T116,主包,Renew.same_today,今天的席位安排完全相同，明日转移方式不同，长期保障可以相反。,通过,no axioms,06_社区复核/Right.lean,1234,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§1
+T117,主包,Renew.forget_cost,把行动和后续结果的关联抹掉，原来可维持的保障可能消失。,通过,no axioms,06_社区复核/Right.lean,1251,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T118,主包,Renew.terminal,没有后继的示例仍能通过仅要求安全的检验。,通过,no axioms,06_社区复核/Right.lean,1261,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§28 §210
+T119,主包,Renew.to_safety,能不断继续的安全保障蕴含原有安全保障。,通过,no axioms,06_社区复核/Right.lean,1274,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§272
+T120,主包,Renew.exclude_terminal,没有后继的示例不能通过还要求开放的检验。,通过,no axioms,06_社区复核/Right.lean,1279,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§234 §272
+T121,主包,Renew.repeatable,在给定示例中存在同时安全且可反复继续的安排。,通过,no axioms,06_社区复核/Right.lean,1284,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§142 §333
+T122,主包,Renew.open_hall,在所列有限性、非空与外生变化假设下，反复保障等价于每个可达点有后继且共同图均无短缺。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1291,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§27 §129 §260
+T123,主包,Council.must_meet,若有规则兑现全部双向一致承诺，任意两个受保护联盟必须相交，含自比。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1332,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T124,主包,Council.sufficient,若受保护联盟两两相交，则给出的判定规则兑现全部承诺。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1347,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T125,主包,Council.decision_test,存在合规二值规则，当且仅当受保护联盟两两相交。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1354,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§304
+T126,主包,Council.sole_gives_voice,若一对受保护联盟的交集至多含指定席，该席在任何合规规则中都有成为关键一票的机会。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1359,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§311
+T127,主包,Council.ignoreOne_voiceless,特制的略去一席规则使该席永远不能成为关键一票。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1381,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T128,主包,Council.ignoreOne_works,若任意两个受保护联盟都在指定席以外相交，略去该席的规则合规。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1394,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T129,主包,Council.voice_test,所有合规规则都使某席有关键机会，等价于有一对受保护联盟交集至多含该席。无合规规则时可空真。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1406,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§309
+T130,主包,Council.guarantee_test,要求规则可行且指定诸席各有保证，恰需联盟两两相交且每一指定席都是某对联盟的唯一交点。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1415,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§302
+T131,主包,Bench.honours_pairs,三席多数决兑现三对席位的一致承诺。,通过,no axioms,06_社区复核/Right.lean,1432,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T132,主包,Bench.no_single,在三对承诺全部有效时，没有一人总能决定结果。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1447,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§279,§281 §321
+T133,主包,Bench.every_seat,三席中的每一席都能作为两对的唯一交点。,通过,no axioms,06_社区复核/Right.lean,1464,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T134,主包,Bench.unique_rule,任何兑现三对承诺的规则同三席多数决逐项相同。,通过,no axioms,06_社区复核/Right.lean,1483,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§279,§313
+T135,主包,Bench.one_result,多数决逐案结果唯一、无人总能单独决定、每席皆有关键机会。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1494,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,§279,§271 §280 §320
+T136,主包,Hearing.pool,对同一记录下所有世界合规，等价于兑现其承诺的并集。,通过,no axioms,06_社区复核/Right.lean,1515,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T137,主包,Hearing.local_test,在有限覆盖等条件下，一轮受保障听审恰需合并承诺相容且经资格筛选的共同图无短缺。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1532,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§267 §301 §303
+T138,主包,Hearing.repeated_test,同样假设下，外生变化中反复听审要求每个可达点可继续并逐一满足一轮检验，反向也成立。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1569,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§260 §360
+T139,主包,Records.refine,若只要求选得到一条使人有关键机会的规则，细化记录保留此可能。,通过,no axioms,06_社区复核/Right.lean,1602,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§224
+T140,主包,Records.from_guarantee,每种合规规则皆保障指定席的机会且合规可行，推出至少选得到一条这样的规则。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1612,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T141,主包,Records.jointly,示例在不区分两种情形的记录下有保证。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1634,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T142,主包,Records.separately,同例一旦区分两种情形，强保证失败。,通过,no axioms,06_社区复核/Right.lean,1650,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,
+T143,主包,Records.leak,细化信息后仍可选到好规则，却已有合规规则能消去指定席的影响。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1662,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§224 §283 §315
+T144,主包,Records.separate_gain,另一个示例中，细化记录反倒恢复了强保证。,通过,classical.choice / propext / quot.sound,06_社区复核/Right.lean,1668,7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab,,§315
+SD01,1833 工时专案,SixDays.cross_mill,两家各报五小时，分开合格，合计超过九小时。,通过,no axioms,04_历史与研究/1833工时专案/SixDays.lean,10,65d7cb0a7df8984c6ea907235ad4459873bd1a3ddec29e6a5e1b4aa6d6f92bb3,,
+SD02,1833 工时专案,SixDays.no_separate_mills,把九小时合计限制拆成两家完全独立的判定，无法对每一对时数都准确。,通过,no axioms,04_历史与研究/1833工时专案/SixDays.lean,13,65d7cb0a7df8984c6ea907235ad4459873bd1a3ddec29e6a5e1b4aa6d6f92bb3,,
+SD03,1833 工时专案,SixDays.eight_suffices,六天每天至多八小时，足以同时满足九小时日限与四十八小时周限。,通过,no axioms,04_历史与研究/1833工时专案/SixDays.lean,27,65d7cb0a7df8984c6ea907235ad4459873bd1a3ddec29e6a5e1b4aa6d6f92bb3,,
+SD04,1833 工时专案,SixDays.more_than_eight,九、七、八、八、八、八合格，首日超过八小时。,通过,no axioms,04_历史与研究/1833工时专案/SixDays.lean,39,65d7cb0a7df8984c6ea907235ad4459873bd1a3ddec29e6a5e1b4aa6d6f92bb3,,
+SD05,1833 工时专案,SixDays.week_matters,九、九、八、八、八、八逐日合格，合计却超时。,通过,no axioms,04_历史与研究/1833工时专案/SixDays.lean,44,65d7cb0a7df8984c6ea907235ad4459873bd1a3ddec29e6a5e1b4aa6d6f92bb3,,
+SD06,1833 工时专案,SixDays.day_matters,十、六、八、八、八、八合计合格，首日却超时。,通过,no axioms,04_历史与研究/1833工时专案/SixDays.lean,49,65d7cb0a7df8984c6ea907235ad4459873bd1a3ddec29e6a5e1b4aa6d6f92bb3,,
+SD07,1833 工时专案,SixDays.no_separate_days,后四天各固定八小时，也无法用前两天彼此独立的判断精确刻画全周合格。,通过,no axioms,04_历史与研究/1833工时专案/SixDays.lean,56,65d7cb0a7df8984c6ea907235ad4459873bd1a3ddec29e6a5e1b4aa6d6f92bb3,,
+TH01,时数与尺度,Threshold.cancel_common,自然数不等式两边加了相同的数，可将它一并消去。,通过,no axioms,03_自由的条件/补证_时数与尺度/Threshold.lean,18,941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5,,
+TH02,时数与尺度,Threshold.comparison,若能准确回答所有加时申请，两个未超限且同信号的情形中，前者用时不大于后者。,通过,no axioms,03_自由的条件/补证_时数与尺度/Threshold.lean,25,941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5,,
+TH03,时数与尺度,Threshold.necessary,准确回答所有加时申请，要求信号能区分每两种不同的合格已用总时数。,通过,no axioms,03_自由的条件/补证_时数与尺度/Threshold.lean,38,941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5,,
+TH04,时数与尺度,Threshold.sufficient,满足区分条件的信号，可以配上一个逐次准确判定的规则。,通过,no axioms,03_自由的条件/补证_时数与尺度/Threshold.lean,50,941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5,,
+TH05,时数与尺度,Threshold.criterion,存在对所有追加时数都准确的判定，当且仅当能区分各合格已用总数。,通过,no axioms,03_自由的条件/补证_时数与尺度/Threshold.lean,61,941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5,,
+TH06,时数与尺度,Threshold.total_suffices,直接传递已用总数就够。,通过,no axioms,03_自由的条件/补证_时数与尺度/Threshold.lean,69,941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5,,
+TH07,时数与尺度,Threshold.remaining_suffices,在已用时数未超限的前提下，传递剩余时数也够。,通过,no axioms,03_自由的条件/补证_时数与尺度/Threshold.lean,73,941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5,,
+TH08,时数与尺度,Threshold.venues,两地的二加三与四加一不必分别报告，总数相同就能回答这里的问题。,通过,no axioms,03_自由的条件/补证_时数与尺度/Threshold.lean,88,941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5,,
+TH09,时数与尺度,Threshold.restricted,只须回答能否再做一小时，一位信号足够。换成任意加时申请，这个信号会失效。,通过,no axioms,03_自由的条件/补证_时数与尺度/Threshold.lean,99,941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5,,
+TH10,时数与尺度,Threshold.rising,这族尺度中，下一格的数值严格高于本格。,通过,no axioms,03_自由的条件/补证_时数与尺度/Threshold.lean,118,941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5,,
+TH11,时数与尺度,Threshold.ordered,任意两个依次排列的格子都保持严格次序。,通过,no axioms,03_自由的条件/补证_时数与尺度/Threshold.lean,126,941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5,,
+TH12,时数与尺度,Threshold.normalized,这族尺度都从一开始，处处取正值。,通过,no axioms,03_自由的条件/补证_时数与尺度/Threshold.lean,133,941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5,,
+TH13,时数与尺度,Threshold.recover_parameter,尺度在编号一处的值相同，就能断定两者参数相同。,通过,no axioms,03_自由的条件/补证_时数与尺度/Threshold.lean,139,941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5,,
+LD01,退货单,Ledger.indistinguishable,逐日获准申请数相同，依同一公开记录订货，可见账簿始终相同。,通过,no axioms,03_自由的条件/补证_退货单/Ledger.lean,16,766d89308252fc1d589f01ac569571f75e0caf16e16804efb17424d91ca7d02f,,
+LD02,退货单,Ledger.no_exact,对任一这种订货法，不能从截至当日的账簿无误还原所有情形下当日申请总数。,通过,no axioms,03_自由的条件/补证_退货单/Ledger.lean,29,766d89308252fc1d589f01ac569571f75e0caf16e16804efb17424d91ca7d02f,,
+LD03,退货单,Ledger.recover,已发数与两类未领到的数目合计，恰为申请总数。,通过,propext,03_自由的条件/补证_退货单/Ledger.lean,42,766d89308252fc1d589f01ac569571f75e0caf16e16804efb17424d91ca7d02f,,
+LD04,退货单,Ledger.flag_gap,即便再报有没有人没领到，十二份货的两份相同记录仍可对应不同申请总数。,通过,no axioms,03_自由的条件/补证_退货单/Ledger.lean,50,766d89308252fc1d589f01ac569571f75e0caf16e16804efb17424d91ca7d02f,,
+LD05,退货单,Ledger.ceiling,按当日发出量续订，此后订量都不超过当天获准申请数。,通过,propext,03_自由的条件/补证_退货单/Ledger.lean,65,766d89308252fc1d589f01ac569571f75e0caf16e16804efb17424d91ca7d02f,,
+LD06,退货单,Ledger.threshold,这种续订法下，某日订量达标，等价于初始订量和此前每天获准申请数一并达标。,通过,propext,03_自由的条件/补证_退货单/Ledger.lean,72,766d89308252fc1d589f01ac569571f75e0caf16e16804efb17424d91ca7d02f,,
+LD07,退货单,Ledger.down,每日定量且账目相符时，日均发出数向下取整后低于定量，恰在出现过退货时。,通过,propext,03_自由的条件/补证_退货单/Ledger.lean,94,766d89308252fc1d589f01ac569571f75e0caf16e16804efb17424d91ca7d02f,,
+LD08,退货单,Ledger.up_drop,同样的账目，向上取整后要低于定量，退货总数至少应与天数相等。,通过,propext,03_自由的条件/补证_退货单/Ledger.lean,103,766d89308252fc1d589f01ac569571f75e0caf16e16804efb17424d91ca7d02f,,
+RM01,三把钥匙,Rooms.all_fixed,两学期人人原地续住的充要条件，是在共同资格表上存在一次完整分配。,通过,no axioms,03_自由的条件/补证_三把钥匙/Rooms.lean,12,3f508081571e7e188424815bb47a58ff299d02bb9c213fb3861b0cb1e7c8c7cf,,
+RM02,三把钥匙,Rooms.residual_iff,一组人能原地续住，等价于能选好头一期分配，使续住合格且余房能安置其余住户。,通过,no axioms,03_自由的条件/补证_三把钥匙/Rooms.lean,31,3f508081571e7e188424815bb47a58ff299d02bb9c213fb3861b0cb1e7c8c7cf,,
+RM03,三把钥匙,Rooms.companion,第一期住满而第二期不会重占时，一户迁居，新房的原住户也必迁居。,通过,no axioms,03_自由的条件/补证_三把钥匙/Rooms.lean,60,3f508081571e7e188424815bb47a58ff299d02bb9c213fb3861b0cb1e7c8c7cf,,
+RM04,三把钥匙,Rooms.shared_only,两户各自能跨期保住的住处都限于同一间，两户不可能同时留在原处。,通过,no axioms,03_自由的条件/补证_三把钥匙/Rooms.lean,72,3f508081571e7e188424815bb47a58ff299d02bb9c213fb3861b0cb1e7c8c7cf,,
+RM05,三把钥匙,Rooms.vacancy,有空置时，单户从一间迁到另一间可以不牵动别人。,通过,no axioms,03_自由的条件/补证_三把钥匙/Rooms.lean,86,3f508081571e7e188424815bb47a58ff299d02bb9c213fb3861b0cb1e7c8c7cf,,
+RT01,出车以前,Routes.table,在固定的答复表下，存在应对每种情况的报信法，恰在各情况都能找到合用的表项时。,通过,classical.choice,03_自由的条件/补证_出车以前/Routes.lean,15,f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f,,
+RT02,出车以前,Routes.departure,只先定第一步，随后披露全情，有解恰在每种情形都有表中某一步能接成完整方案时。,通过,classical.choice,03_自由的条件/补证_出车以前/Routes.lean,30,f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f,,
+RT03,出车以前,Routes.postpone,已能分阶段执行，把第一步再改报得粗些，仍可接成原方案。,通过,no axioms,03_自由的条件/补证_出车以前/Routes.lean,42,f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f,,
+RT04,出车以前,Routes.fixed_report,依信号选定整条路线能通行，等价于它避开该信号下任何可能封闭的地点。,通过,no axioms,03_自由的条件/补证_出车以前/Routes.lean,52,f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f,,
+RT05,出车以前,Routes.unmerge,每个控制者都可绕过，蕴含每个单独地点都可绕过。,通过,no axioms,03_自由的条件/补证_出车以前/Routes.lean,67,f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f,,
+RT06,出车以前,Routes.rename,把地点一一改名为控制者且没有额外控制者，保留逐个绕过的能力。,通过,no axioms,03_自由的条件/补证_出车以前/Routes.lean,73,f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f,,
+RT07,出车以前,Routes.separate,每次恰须避开指定的一处，信号足以定案就须能区分不同指定地点。,通过,no axioms,03_自由的条件/补证_出车以前/Routes.lean,84,f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f,,
+RT08,出车以前,Routes.no_disjoint,三处地点中每次使用两处，任意两方案都有公共地点。,通过,no axioms,03_自由的条件/补证_出车以前/Routes.lean,94,f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f,,
+RT09,出车以前,Routes.three_reports,发三种不同信号足以确定该避开三处中的哪一处。,通过,no axioms,03_自由的条件/补证_出车以前/Routes.lean,107,f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f,,
+RT10,出车以前,Routes.not_two,两种信号不足以在出发前就确定三处中必须绕开的地点。,通过,no axioms,03_自由的条件/补证_出车以前/Routes.lean,109,f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f,,
+RT11,出车以前,Routes.two_early,只须先定第一站、随后知道封闭处时，两种信号就够。,通过,no axioms,03_自由的条件/补证_出车以前/Routes.lean,140,f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f,,
+RT12,出车以前,Routes.not_one_early,这种分阶段办法也不能让所有情况共用一个出发信号。,通过,no axioms,03_自由的条件/补证_出车以前/Routes.lean,145,f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f,,
+RT13,出车以前,Routes.merger,每个地点都能绕开，合并控制权后可以有一个控制者无法绕开。,通过,no axioms,03_自由的条件/补证_出车以前/Routes.lean,158,f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f,,
+GT01,收摊以前,Gate.subtract,要用自然数减法检验两段总时长不超限，须保留被减去的一段本身不超限的条件。,通过,propext,03_自由的条件/补证_收摊以前/Gate.lean,25,6db05506157bc95d4921c6787fda41f28a4d8cca1558fec425fed9770bc13216,,
+GT02,收摊以前,Gate.latest,出发时刻可行，等价于路程安排有效且出发不晚于最后可行时刻。,通过,propext,03_自由的条件/补证_收摊以前/Gate.lean,34,6db05506157bc95d4921c6787fda41f28a4d8cca1558fec425fed9770bc13216,,
+GT03,收摊以前,Gate.witness,若最晚出发时钱够且路程允许，该时刻就是一项可行的选择。,通过,propext,03_自由的条件/补证_收摊以前/Gate.lean,43,6db05506157bc95d4921c6787fda41f28a4d8cca1558fec425fed9770bc13216,,
+GT04,收摊以前,Gate.threshold,可用现金不减时，只验路程和最晚出发时的现金便可判定能否买到。,通过,propext,03_自由的条件/补证_收摊以前/Gate.lean,47,6db05506157bc95d4921c6787fda41f28a4d8cca1558fec425fed9770bc13216,,
+GT05,收摊以前,Gate.uniform,最迟时刻的检验对所有摊位都准确，当且仅当可用现金随时间不减少。,通过,propext,03_自由的条件/补证_收摊以前/Gate.lean,57,6db05506157bc95d4921c6787fda41f28a4d8cca1558fec425fed9770bc13216,,
+GT06,收摊以前,Gate.delayed,到约定时刻才一次发款，往后可用现金不减少。,通过,no axioms,03_自由的条件/补证_收摊以前/Gate.lean,73,6db05506157bc95d4921c6787fda41f28a4d8cca1558fec425fed9770bc13216,,
+GT07,收摊以前,Gate.comparison,原路程有效时，要保留每条不减现金曲线下的原有机会，新路程须有效、价不升且最迟出发不提前，免费时免去末项。,通过,propext,03_自由的条件/补证_收摊以前/Gate.lean,84,6db05506157bc95d4921c6787fda41f28a4d8cca1558fec425fed9770bc13216,,
+GT08,收摊以前,Gate.empty,原路程本来无效时，保住原有机会这个要求自动满足。,通过,propext,03_自由的条件/补证_收摊以前/Gate.lean,114,6db05506157bc95d4921c6787fda41f28a4d8cca1558fec425fed9770bc13216,,
+GT09,收摊以前,Gate.wages,初始现金加非负固定时薪所得，随工作时数不减。,通过,propext,03_自由的条件/补证_收摊以前/Gate.lean,117,6db05506157bc95d4921c6787fda41f28a4d8cca1558fec425fed9770bc13216,,
+GT10,收摊以前,Gate.example_day,一份逐时领薪的算例中，原摊位买得起，便宜摊位赶不上，后者推迟收摊一格才赶得上。,通过,propext,03_自由的条件/补证_收摊以前/Gate.lean,124,6db05506157bc95d4921c6787fda41f28a4d8cca1558fec425fed9770bc13216,,
+WN01,回信以前,Window.pivots,逐时都能回信，恰在起点、各开放时刻的下一格和期限缩短处都能回信时。,通过,no axioms,03_自由的条件/补证_回信以前/Window.lean,21,6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494,,
+WN02,回信以前,Window.ordered,期限不倒退时，只须检查起点和各次开放之后一格。,通过,no axioms,03_自由的条件/补证_回信以前/Window.lean,38,6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494,,
+WN03,回信以前,Window.hidden,各期限不早于对应改动时刻时，每一处期限倒退都能构造一张漏检的开放表。,通过,no axioms,03_自由的条件/补证_回信以前/Window.lean,48,6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494,,
+WN04,回信以前,Window.universal,各期限可行且即到即收时，简化检验总能保证全面覆盖，当且仅当期限不倒退。,通过,no axioms,03_自由的条件/补证_回信以前/Window.lean,67,6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494,,
+WN05,回信以前,Window.later,若每个新期限都容得下该处或后面某处的旧期限，则旧的全面覆盖可以保留。,通过,no axioms,03_自由的条件/补证_回信以前/Window.lean,86,6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494,,
+WN06,回信以前,Window.comparison,旧期限可行时，上述比较也是对所有不可能提前送达的回信安排保留全面覆盖的必要条件。,通过,propext,03_自由的条件/补证_回信以前/Window.lean,94,6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494,,
+WN07,回信以前,Window.impossible,旧期限有一处早于改动本身时，保住原先全面覆盖的要求自动满足。,通过,no axioms,03_自由的条件/补证_回信以前/Window.lean,107,6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494,,
+WN08,回信以前,Window.attain,从任一给定格到最后一格，总有一处达到这段的最早期限。,通过,no axioms,03_自由的条件/补证_回信以前/Window.lean,119,6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494,,
+WN09,回信以前,Window.tabulate,能把每一格起至末尾的最早期限一并列成表。,通过,no axioms,03_自由的条件/补证_回信以前/Window.lean,140,6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494,,
+WN10,回信以前,Window.increasing,这样列出的期限随格序不倒退。,通过,no axioms,03_自由的条件/补证_回信以前/Window.lean,158,6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494,,
+WN11,回信以前,Window.normalize,改用从各格向后看的最早期限，不改变整张表能否全面覆盖。,通过,no axioms,03_自由的条件/补证_回信以前/Window.lean,166,6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494,,
+WN12,回信以前,Window.shortcut,按最早期限表只查起点与开放后第一格，等价于在原表逐时核查。,通过,no axioms,03_自由的条件/补证_回信以前/Window.lean,177,6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494,,
+WN13,回信以前,Window.scale,旧期限可行时，两张表之间能否普遍保留覆盖，恰由两张最早期限表逐格比较决定。,通过,propext,03_自由的条件/补证_回信以前/Window.lean,182,6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494,,
+RY01,补上第二张纸,Relay.carry,给付须沿每支细箭延续，就也须沿任何有限条首尾相接的细箭延续。,通过,no axioms,03_自由的条件/补证_补上第二张纸/Relay.lean,37,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY02,补上第二张纸,Relay.extremal,若沿细箭从红走不到白，只给从红可达的卷宗，以及只拒绝能走到白的卷宗，都是合规办法。,通过,no axioms,03_自由的条件/补证_补上第二张纸/Relay.lean,46,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY03,补上第二张纸,Relay.possible,存在合规的给付办法，当且仅当没有一条从红到白的细箭路，原地也算一路。,通过,no axioms,03_自由的条件/补证_补上第二张纸/Relay.lean,65,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY04,补上第二张纸,Relay.evade,按细箭合规且没有一次补送能使拒绝变为给付，等价于加上反向补送箭头后仍合规。,通过,classical.choice / propext / quot.sound,03_自由的条件/补证_补上第二张纸/Relay.lean,74,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY05,补上第二张纸,Relay.each,规则可行且每种规则下总有一趟有效，恰在细箭从红到白不通、加反向补送箭头后通时成立。,通过,classical.choice / propext / quot.sound,03_自由的条件/补证_补上第二张纸/Relay.lean,86,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY06,补上第二张纸,Relay.fixed,能事先指定同一趟保证有效，恰须规则可行，且有一趟的起点沿细箭通白，终点可从红沿细箭到达。,通过,classical.choice / propext / quot.sound,03_自由的条件/补证_补上第二张纸/Relay.lean,99,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY07,补上第二张纸,Relay.same_start,在所列约束下，先定起点、容许依合规规则挑终点仍能保证有效，等价于能预先定下整趟。,通过,no axioms,03_自由的条件/补证_补上第二张纸/Relay.lean,119,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY08,补上第二张纸,Relay.same_finish,在所列约束下，先定终点、容许依合规规则挑起点仍能保证有效，等价于能预先定下整趟。,通过,no axioms,03_自由的条件/补证_补上第二张纸/Relay.lean,136,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY09,补上第二张纸,Relay.replace_walk,细箭不变，每支旧反向补送箭头都能以新混合图的一条路代替，旧混合图上相通的仍然相通。,通过,no axioms,03_自由的条件/补证_补上第二张纸/Relay.lean,153,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY10,补上第二张纸,Relay.comparison,细箭不变，对所有红白标记保住逐规则的保证，当且仅当每支旧反向补送箭头都可用新混合图的一条路代替。,通过,classical.choice / propext / quot.sound,03_自由的条件/补证_补上第二张纸/Relay.lean,164,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY11,补上第二张纸,Relay.fixed_comparison,细箭不变，普遍保住预选一趟的保证，当且仅当每趟无法沿细箭回头的旧补送都有一趟新补送，新起点沿细箭通旧起点，旧终点通新终点。,通过,classical.choice / propext / quot.sound,03_自由的条件/补证_补上第二张纸/Relay.lean,191,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY12,补上第二张纸,Relay.earlier,每趟自起初至各自截止时刻都可办理，则较晚有的两类保证，在较早时也有。,通过,no axioms,03_自由的条件/补证_补上第二张纸/Relay.lean,223,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY13,补上第二张纸,Relay.last_minute,假定逐规则的保证此刻还在。下一格失去它，当且仅当下一格混合图的最小给付办法合规，且按它有一趟有效补送恰在此刻到期。,通过,classical.choice / propext / quot.sound,03_自由的条件/补证_补上第二张纸/Relay.lean,236,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY14,补上第二张纸,Relay.two_rules,三副卷宗中，满一张即给与满两张才给，都符合头一副拒付、第三副给付的约定。,通过,no axioms,03_自由的条件/补证_补上第二张纸/Relay.lean,278,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY15,补上第二张纸,Relay.gap,两趟各补一张，每套合规规则下都有一趟有效，却不能事先选定同一趟。,通过,classical.choice / propext / quot.sound,03_自由的条件/补证_补上第二张纸/Relay.lean,287,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY16,补上第二张纸,Relay.clock,两趟分别收至第八和第十七分钟，逐规则保证到第八分钟，严格办法下的机会到第十七分钟，从无通用一趟。,通过,classical.choice / propext / quot.sound,03_自由的条件/补证_补上第二张纸/Relay.lean,301,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY17,补上第二张纸,Relay.express,改开只收两张的直达车，对原标记能预先选定一趟，挪动拒付标记后却会失掉旧有的逐规则保证。,通过,classical.choice / propext / quot.sound,03_自由的条件/补证_补上第二张纸/Relay.lean,326,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,
+RY18,补上第二张纸,Relay.universal_grant,若一切卷宗都须给付，合规办法下便不可能靠补送从拒绝改为给付。,通过,no axioms,03_自由的条件/补证_补上第二张纸/Relay.lean,340,a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22,,

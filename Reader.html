@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'self' file:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Hegel · Philosophy of Right | The comparison reader</title>
+<style>
+:root{--ivory:#f7f6f0;--paper:#fffefa;--ink:#192a2b;--muted:#536461;--rule:#d7d9ce;--rust:#a34125;--teal:#175955;--shade:#e3e6df;--serif:Georgia,"Times New Roman","Songti SC",serif;--sans:Inter,"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.55 var(--sans);color:var(--ink);background:var(--ivory)}
+button,select,input{color:inherit;font:inherit;background:transparent;border:0;border-radius:4px;min-width:0}
+button,select,summary,a{cursor:pointer}
+button{padding:.35rem .6rem;line-height:1.45}
+button:hover,summary:hover{background:#e4eae4}
+button[disabled]{opacity:.42;cursor:default}*:focus-visible{outline:3px solid #d68c4a;outline-offset:2px}
+a{color:var(--teal);text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+a:hover{color:var(--rust)}
+h1,h2,h3,p{margin:0}p+p{margin-top:.8em}
+:lang(zh){font-family:"Noto Serif CJK SC","Songti SC","SimSun",serif;line-height:1.95}
+.mast{display:flex;align-items:center;justify-content:space-between;padding:12px clamp(16px,3vw,55px);color:#fdf9ee;background:#153b3a;gap:16px}
+.brand{display:flex;gap:16px;align-items:center}
+.section{color:#e8bb87;font:42px/1 var(--serif)}
+.brand b{display:block;font:normal clamp(19px,2vw,28px)/1.18 var(--serif)}
+.kicker,.micro{font:600 11px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.kicker{color:#b5cec5;letter-spacing:.19em;margin-bottom:.28rem}
+.mast nav{display:flex;gap:8px;flex-wrap:wrap}
+.mast button{color:#faf7ee;border:1px solid #60807c;font-size:14px;padding:7px 14px}
+.mast button:hover{background:#295350}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:0;flex:1}
+body{height:100dvh;display:flex;flex-direction:column}
+.book,.study{display:flex;flex-direction:column;min-height:0;min-width:0}
+.book{background:#e1e2d9;border-right:1px solid var(--rule)}
+.strip{height:51px;flex-shrink:0;display:flex;align-items:center;justify-content:space-between;padding:0 3%;gap:8px;border-bottom:1px solid var(--rule);font-size:14px;background:var(--ivory)}
+.strip>div,.sequence,.scale{display:flex;gap:2px;align-items:center}
+.strip button{font-size:18px;line-height:1.1;min-height:32px}
+.strip .small{font-size:13px}
+#page{width:3.5em;text-align:center;border:1px solid #aebbb2;appearance:textfield;-moz-appearance:textfield;padding:3px 0;background:var(--paper);font-variant-numeric:tabular-nums}
+#page::-webkit-inner-spin-button,#page::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+#folio{overflow:auto;position:relative;flex:1;scrollbar-color:#a3aca4 #dee0d8;overscroll-behavior:contain}
+#sheet{position:relative;width:96%;margin:15px auto 60px;background:#fffdf3;box-shadow:0 2px 10px #41545129}
+#scan{display:block;width:100%;mix-blend-mode:multiply}
+#marker{position:absolute;left:1%;width:7%;border-bottom:2px solid var(--rust);pointer-events:none}
+#marker:after{content:'';position:absolute;right:-2px;top:-4px;border:5px solid transparent;border-left:8px solid var(--rust)}
+#marker[hidden]{display:none}
+#scan-error{padding:20px;color:var(--rust)}
+#locate{color:var(--teal);font-weight:600}
+.study{background:var(--paper)}
+#contents{max-width:min(80%,36rem);font-weight:500;font-size:14px;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+#article{overflow:auto;padding:clamp(18px,3vw,48px) clamp(20px,4vw,70px) 65px;flex:1;scrollbar-gutter:stable}
+#article>*{max-width:48rem;margin-left:auto;margin-right:auto}
+.micro{color:var(--rust)}
+h1{font:normal clamp(30px,3vw,48px)/1.08 var(--serif);letter-spacing:-.02em;overflow-wrap:anywhere;margin:12px 0 18px}
+h2{font:normal 24px/1.3 var(--serif);margin:16px 0 10px}
+h3{font-weight:600;font-size:15px;margin:18px 0 7px}
+#article .lead{font:normal clamp(19px,1.55vw,24px)/1.55 var(--serif);margin-bottom:1.05em}
+.meta{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.pale{color:var(--muted);font-size:14px;line-height:1.6}
+.badge{border-radius:3px;padding:.15em .5em;background:#e7f1ec;color:#13554c;font-size:13px;font-weight:500}
+.badge.local{background:#fbede1;color:#853816}
+.badge.text{background:#eeeae4;color:#534b46}
+.gloss{margin-top:22px;border-top:1px solid var(--rule);padding-top:16px}
+details{border-block:1px solid var(--rule);padding-block:5px;margin-top:24px}
+summary{color:var(--teal);font-size:14px;font-weight:600;padding:8px 0}
+details[open]{padding-bottom:16px}
+.zh{font-size:17px}
+.zh h2{font-size:21px;font-family:inherit;font-weight:600}
+.quote{border-left:2px solid var(--rust);padding:3px 0 3px 16px;margin-top:12px;font-size:16px}
+.item{display:grid;grid-template-columns:4.2em minmax(0,1fr) 16px;align-items:start;gap:6px;display:grid;width:100%;text-align:left;line-height:1.45;border-bottom:1px solid var(--rule);border-radius:0;padding:13px 0;text-decoration:none}
+.item:hover{background:#edf2ee}
+.item b{color:var(--rust);font-weight:600;font-size:13px;padding-top:1px}
+.item span{color:var(--ink);overflow-wrap:anywhere}
+.item small{display:block;color:var(--muted);font-size:12px;margin-top:3px;overflow-wrap:anywhere}
+.item em{font-style:normal;color:var(--teal)}
+.subnav{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-top:22px;font-size:14px}
+.subnav a{text-decoration:none}
+.back{font-size:14px;display:inline-block;margin-bottom:18px}
+.inline{border:1px solid var(--rule);font-size:13px;background:var(--ivory);margin:5px 3px 0 0}
+pre{font:13px/1.63 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;background:#eef2ee;border-left:2px solid var(--teal);padding:16px 18px;tab-size:2;margin-top:14px}
+.codeview{display:block;font-size:13px;line-height:1.7;overflow:auto;max-height:65vh;white-space:pre;word-break:normal;margin:0}
+.codeview span{display:block;min-width:max-content;padding-right:1em}
+.codeview .hl{background:#ffdfac}
+.codeview i{font-style:normal;color:var(--muted);display:inline-block;min-width:4em;padding-right:1em;text-align:right;user-select:none}
+dialog{background:var(--paper);border:1px solid var(--rule);box-shadow:0 12px 60px #112b2826;border-radius:7px;width:min(710px,95vw);max-height:90dvh;color:var(--ink);padding:0}
+dialog::backdrop{background:#0f29299e}
+.winhead{display:flex;align-items:center;justify-content:space-between;padding:18px 22px 12px;gap:14px}
+.winhead h2{margin:0;font-size:24px;overflow-wrap:anywhere}
+.winhead button{font-size:23px;line-height:1}
+#look{display:flex;gap:7px;padding:0 20px 12px}
+#look input,#look select{border:1px solid #a6b6af;background:white;padding:9px 10px}
+#look input{flex:1}
+#view{height:57vh;overflow:auto;overscroll-behavior:contain;padding:0 22px}
+#view .item{font-size:15px}
+#info{padding:4px 22px 25px;max-height:72dvh;overflow:auto}
+#info li{margin-bottom:6px}
+#preview{width:min(1080px,96vw)}
+#total{font-size:13px;color:var(--muted);padding:9px 22px;border-top:1px solid var(--rule)}
+.footer{font-size:12px;letter-spacing:.01em;color:var(--muted);display:flex;align-items:center;justify-content:space-between;gap:14px;padding:7px 3%;border-top:1px solid var(--rule)}
+#menu-bar{display:none}
+@media(min-width:1750px){main{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#sheet{max-width:1000px}}
+@media(max-width:1040px){.wide{display:none}.strip{gap:3px}.mast nav{gap:5px}.mast button{padding:7px 9px}#contents{max-width:73%}#article{padding:25px 23px 48px}.strip button{padding:4px 7px}}
+@media(max-width:780px){
+ .mast{padding:10px 13px;gap:8px}.section{font-size:30px}.brand{gap:9px}.brand b{font-size:18px}.kicker{font-size:9px}.mast button{font-size:13px;padding:6px 8px}
+ .mast nav{flex-wrap:nowrap}.mast nav button:nth-child(2){display:none}
+ body{height:100dvh}main{display:flex;flex-direction:column}
+ .book,.study{flex:1}.book{border:0}
+ #menu-bar{display:flex;border-bottom:1px solid var(--rule);font-size:14px}
+ #menu-bar button{flex:1;border-radius:0;padding:10px 0}
+ #menu-bar [aria-pressed=true]{box-shadow:inset 0 -3px var(--rust);color:var(--rust);font-weight:600}
+ body[data-panel=read] .book,body[data-panel=scan] .study{display:none}
+ .strip{height:45px}.footer{display:none}.winhead{padding:15px}#look{padding:0 12px 10px}#view{padding:0 15px}
+ #article{padding:24px 18px 65px}.meta{font-size:12px;gap:7px}#sheet{margin:10px auto 28px}
+ #contents{font-size:13px}#look select{padding:5px 3px;max-width:35%}
+}
+@media(max-width:395px){.section{display:none}.brand b{font-size:16px}.mast nav button{font-size:12px;padding:6px}.kicker{letter-spacing:.13em}#article{padding-inline:15px}.strip button{padding-inline:6px}}
+</style>
+</head>
+<body data-panel="read">
+<header class="mast">
+ <div class="brand"><div class="section" aria-hidden="true">§</div><div><div class="kicker">G. W. F. Hegel · 1821</div><b>Philosophy of Right</b></div></div>
+ <nav aria-label="Reader tools"><button id="search">Find <span class="wide">a passage</span></button><button id="allproofs">231 proofs</button><button id="about">Guide</button></nav>
+</header>
+<nav id="menu-bar" aria-label="Reading pane"><button id="to-read" aria-pressed="true">Commentary</button><button id="to-book" aria-pressed="false">German original</button></nav>
+<main>
+ <section class="book" aria-label="1821 German facsimile">
+  <div class="strip">
+   <div class="sequence"><button id="prev-page" aria-label="Previous PDF page">‹</button><label for="page">PDF&nbsp;</label><input id="page" type="number" inputmode="numeric" min="1" max="380" value="94"><span> / 380</span><button id="next-page" aria-label="Next PDF page">›</button></div>
+   <button id="locate" class="small">Locate §67</button>
+   <div class="scale"><button id="out" aria-label="Zoom out">−</button><button id="fit" class="small" aria-label="Reset zoom">100%</button><button id="in" aria-label="Zoom in">+</button></div>
+  </div>
+  <div id="folio" tabindex="0">
+   <div id="sheet"><img id="scan" alt="Page from Hegel’s 1821 German edition"><span id="marker" hidden></span></div>
+   <p id="scan-error" hidden>Keep both Pages files next to Reader.html or consult the PDF.</p>
+  </div>
+ </section>
+ <section class="study" aria-label="Reading guide and proof explorer">
+  <div class="strip">
+   <button id="contents" class="small">Contents</button>
+   <div><button id="prev" aria-label="Previous passage or proof">←</button><button id="next" aria-label="Next passage or proof">→</button></div>
+  </div>
+  <article id="article" tabindex="0" aria-live="polite">Loading the local edition… <noscript>Enable JavaScript for the interactive reader or use Comparison.md and Proofs.md.</noscript></article>
+ </section>
+</main>
+<div class="footer"><span>Berlin · Nicolaische Buchhandlung · <a id="pdf" target="_blank" rel="noopener" href="Hegel-1821.pdf">Open facsimile PDF</a></span><span>English guide · 中文评注 · Lean 3.42.1</span></div>
+<dialog id="catalog"><div class="winhead"><h2>Find a passage or proof</h2><button aria-label="Close" data-close>×</button></div>
+ <div id="look"><input type="search" id="q" placeholder="§67, T024, freedom, 良心…" aria-label="Search English and Chinese">
+ <select id="kind" aria-label="Result type"><option value="all">All entries</option><option value="toc">Contents</option><option value="p">Passages</option><option value="t">Proofs</option><option value="n">Notes</option></select></div>
+ <div id="view"></div><p id="total" aria-live="polite"></p>
+</dialog>
+<dialog id="preview"><div class="winhead"><h2 id="heading">Guide</h2><button aria-label="Close" data-close>×</button></div><div id="info"></div></dialog>
+<script src="Reader-data.js"></script>
+<script src="Pages-001-190.js"></script>
+<script src="Pages-191-380.js"></script>
+<script src="Reader-ui.js"></script>
+</body></html>

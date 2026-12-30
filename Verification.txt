@@ -1,0 +1,656 @@
+HR-P02 index SHA-256 180aa6a7ca6282084b2d2cee6c46d3d23b0dfc3470e3f6e22e6688941435df19
+380 passage links and 231 names, source lines, hashes and backlinks agree.
+Sections 1 to 360: 30 local reconstructions, 216 comparisons, 114 textual readings.
+Preface: 5 comparisons, 15 textual readings. 10 notes and 12 errata located.
+Lean (version 3.42.1, commit 68455b087d87, Release)
+
+--- Right ---
+SHA256 7eb5c2010c9404c2204b5e253930e9e136f0e0a625e50eab88036c18a503dbab
+01 Hall  m applicants n slots  graphs / individual / joint / gap
+1 1 2 1 1 0
+1 2 4 3 3 0
+1 3 8 7 7 0
+1 4 16 15 15 0
+2 1 4 1 0 1
+2 2 16 9 7 2
+2 3 64 49 46 3
+2 4 256 225 221 4
+3 1 8 1 0 1
+3 2 64 27 0 27
+3 3 512 343 247 96
+3 4 4096 3375 3125 250
+4 1 16 1 0 1
+4 2 256 81 0 81
+4 3 4096 2401 0 2401
+4 4 65536 50625 37823 12802
+graphs 74954
+02 two records / each world possible / constant plan / loss 256 49 31 18
+03 two states, invisible two worlds per state. enumerated by policy-mask classes
+systems / now / safe / safe and nonblocking 1048576 126976 71176 37510
+04 action-dependent systems / safe / safe and nonblocking 4096 2752 1896
+05 three members four slots / pairwise / joint / fragmented counterexamples 4096 1827 1695 132
+closed nonempty intervals / pairwise (=joint) 1000 442
+06 supply networks with endowments checked against deletion 4096
+07 strict orders / satisfying all / counts after dropping each condition 6 0 [1, 1, 1]
+08 valid household schedules / rotating / standing 4 2 2
+09 independent sale pairs with initial title / same-item noncommuting 32768 16
+10 initial surplus states / reversals allowing all buy / reversals if buy<=add 540 140 0
+11 finite schedules square size / all limited / all slots sold 2 9 2
+11 finite schedules square size / all limited / all slots sold 3 343 174
+11 finite schedules square size / all limited / all slots sold 4 50625 35714
+12 responsibility observations / conflicting when excuse erased 8 3
+13 three seats / promise families / feasible / guarantee every seat / majority rule code 256 40 2 232
+14 two applicants / three seats / one record / configurations / admitted 16384 92
+15 two records / one applicant / two seats / old-new 00 01 10 11 chosen 4096 3900 72 0 124
+15 two records / one applicant / two seats / old-new 00 01 10 11 forced 4096 3968 32 64 32
+finite tests passed
+Lean (version 3.42.1, commit 68455b087d87, Release)
+Right.lean -t0  exit 0; no output
+Will.difference     no axioms
+Will.abundance     no axioms
+Will.formal_change     no axioms
+Will.nonmonotone     no axioms
+Will.unchanged     classical.choice / propext / quot.sound
+Standing.reciprocal     no axioms
+Standing.unilateral     no axioms
+Standing.thin_domain     no axioms
+Standing.total_iff     no axioms
+Standing.left_adj     no axioms
+Standing.right_adj     no axioms
+Standing.criterion     no axioms
+Standing.two_files     no axioms
+Standing.disclosed_exclusion     no axioms
+Title.convey     classical.choice / propext / quot.sound
+Title.frame     classical.choice / propext / quot.sound
+Title.refusal     classical.choice / propext / quot.sound
+Title.consent_gap     classical.choice / propext / quot.sound
+Title.double_sale     classical.choice / propext / quot.sound
+Title.preserves_validity     classical.choice / propext / quot.sound
+Title.commute     classical.choice / propext / quot.sound
+Hours.reserved_time     no axioms
+Hours.aggregate     classical.choice / propext / quot.sound
+Hours.two_shifts     no axioms
+Hours.subdivision     no axioms
+Hours.split_holders     no axioms
+Hours.each_stage     no axioms
+Hours.no_permanent     no axioms
+Hours.falling     no axioms
+Hours.exhaustion     no axioms
+Hours.bounded     classical.choice / propext / quot.sound
+Hours.changing     no axioms
+Assembly.last_start     no axioms
+Assembly.extremum     no axioms
+Assembly.interval_test     no axioms
+Assembly.fragmented     no axioms
+Positions.correlate     no axioms
+Positions.contrary     classical.choice / propext / quot.sound
+Positions.vacuity     no axioms
+Positions.live     no axioms
+Positions.immunity     classical.choice / propext / quot.sound
+Positions.liberty_without_power     classical.choice / propext / quot.sound
+Accountability.widen     no axioms
+Accountability.difference     no axioms
+Accountability.accident     no axioms
+Accountability.unseen_excuse     no axioms
+Accountability.allowed_without_consent     no axioms
+Accountability.two_lives     no axioms
+Accountability.consent_incomplete     no axioms
+Accountability.scale_gap     no axioms
+Household.standing_split     no axioms
+Household.rotation     no axioms
+Household.anonymous     no axioms
+Household.identical_record     no axioms
+Household.rotate_with_memory     no axioms
+Supply.append     no axioms
+Supply.propagate     no axioms
+Supply.cut     no axioms
+Supply.fixed     no axioms
+Supply.dependency_test     classical.choice / propext / quot.sound
+Supply.cold     no axioms
+Supply.relax     no axioms
+Stock.gap     no axioms
+Stock.reversal     no axioms
+Stock.equal_totals     no axioms
+Stock.affluence     no axioms
+Stock.expand     classical.choice / propext / quot.sound
+Slots.insert_onto     classical.choice / propext / quot.sound
+Slots.finite_onto     classical.choice / propext / quot.sound
+Slots.shortage     classical.choice / propext / quot.sound
+Slots.seed     no axioms
+Slots.assign     classical.choice / propext / quot.sound
+Slots.blocked     classical.choice / propext / quot.sound
+Slots.reach_owner     classical.choice / propext / quot.sound
+Slots.extend     classical.choice / propext / quot.sound
+Slots.no_shortage     classical.choice / propext / quot.sound
+Slots.hall     classical.choice / propext / quot.sound
+Slots.single_slot     no axioms
+Public.common_plan     classical.choice / propext / quot.sound
+Public.public_hall     classical.choice / propext / quot.sound
+Public.group_intersection     no axioms
+Public.refine_record     no axioms
+Public.extra_options     no axioms
+Public.full_record     no axioms
+Public.lost_record     no axioms
+Public.hindsight     no axioms
+Public.irrevocable     no axioms
+Public.staging     no axioms
+Choice.rank_order     no axioms
+Choice.profile     no axioms
+Choice.impossible     no axioms
+Choice.drop_second     no axioms
+Choice.drop_first     no axioms
+Choice.drop_pareto     no axioms
+Voice.preserve     no axioms
+Voice.loss     no axioms
+Voice.restore     no axioms
+Voice.archive_gap     no axioms
+Voice.robust     classical.choice
+Voice.simple_works     no axioms
+Voice.pairs_fail     no axioms
+Voice.distinguish     no axioms
+History.accumulate     no axioms
+History.local_only     no axioms
+History.open_horizon     no axioms
+History.finite_arrival     no axioms
+History.fixed_population     no axioms
+History.incomparable     no axioms
+History.undecided     no axioms
+History.crossing     no axioms
+History.sorts     no axioms
+History.survivors     no axioms
+Renew.largest     no axioms
+Renew.policy_iff     classical.choice / propext / quot.sound
+Renew.renewed_hall     classical.choice / propext / quot.sound
+Renew.same_today     no axioms
+Renew.forget_cost     no axioms
+Renew.terminal     no axioms
+Renew.to_safety     no axioms
+Renew.exclude_terminal     no axioms
+Renew.repeatable     no axioms
+Renew.open_hall     classical.choice / propext / quot.sound
+Council.must_meet     classical.choice / propext / quot.sound
+Council.sufficient     classical.choice / propext / quot.sound
+Council.decision_test     classical.choice / propext / quot.sound
+Council.sole_gives_voice     classical.choice / propext / quot.sound
+Council.ignoreOne_voiceless     classical.choice / propext / quot.sound
+Council.ignoreOne_works     classical.choice / propext / quot.sound
+Council.voice_test     classical.choice / propext / quot.sound
+Council.guarantee_test     classical.choice / propext / quot.sound
+Bench.honours_pairs     no axioms
+Bench.no_single     classical.choice / propext / quot.sound
+Bench.every_seat     no axioms
+Bench.unique_rule     no axioms
+Bench.one_result     classical.choice / propext / quot.sound
+Hearing.pool     no axioms
+Hearing.local_test     classical.choice / propext / quot.sound
+Hearing.repeated_test     classical.choice / propext / quot.sound
+Records.refine     no axioms
+Records.from_guarantee     classical.choice / propext / quot.sound
+Records.jointly     classical.choice / propext / quot.sound
+Records.separately     no axioms
+Records.leak     classical.choice / propext / quot.sound
+Records.separate_gain     classical.choice / propext / quot.sound
+axiom audit 144 {'no axioms': 98, 'classical.choice / propext / quot.sound': 45, 'classical.choice': 1}
+control mutual accepted []
+control mutual mutant rejected ['<temp>/Inspect.lean:1:50: error: type mismatch at application']
+control time accepted []
+control time mutant rejected ['<temp>/Inspect.lean:1:68: error: type mismatch, term']
+control coverage accepted []
+control coverage mutant rejected ['<temp>/Inspect.lean:1:63: error: type mismatch, term']
+control transition accepted []
+control transition mutant rejected ['<temp>/Inspect.lean:1:40: error: type mismatch, term']
+OK finite and Lean
+
+--- SixDays ---
+SHA256 65d7cb0a7df8984c6ea907235ad4459873bd1a3ddec29e6a5e1b4aa6d6f92bb3
+0..10 per day for six ordered days. day<=9, week<=48, day<=8, count
+False False False 11908
+False True False 759653
+True False False 462
+True True False 468097
+True True True 531441
+Fits 999538
+Daily 8 531441
+Two mills. Total pairs, both local, jointly valid, overlooked violations
+121 100 55 45
+Lean (version 3.42.1, commit 68455b087d87, Release)
+SixDays.cross_mill no axioms
+SixDays.no_separate_mills no axioms
+SixDays.eight_suffices no axioms
+SixDays.more_than_eight no axioms
+SixDays.week_matters no axioms
+SixDays.day_matters no axioms
+SixDays.no_separate_days no axioms
+Lean checks passed.
+Finite checks passed.
+
+--- Threshold ---
+SHA256 941d5658e8870684f7e3093722dd18b7bf28a525bb3b2f2b55d0c647366bbbf5
+used=0..9; columns are possible extra hours 0..9
+0 YYYYYYYYYY
+1 YYYYYYYYY.
+2 YYYYYYYY..
+3 YYYYYYY...
+4 YYYYYY....
+5 YYYYY.....
+6 YYYY......
+7 YYY.......
+8 YY........
+9 Y.........
+All encoders of four totals into m symbols, ordinary cap=3
+1 0 of 1
+2 0 of 16
+3 0 of 81
+4 24 of 256
+5 120 of 625
+Fixed one-hour question: 2 reports work. Same reports for all questions: rejected.
+80 scales, 30 levels each: unit fixed, each strictly increasing, level two always distinct.
+Finite checks passed.
+Lean (version 3.42.1, commit 68455b087d87, Release)
+Threshold.cancel_common no axioms
+Threshold.comparison no axioms
+Threshold.necessary no axioms
+Threshold.sufficient no axioms
+Threshold.criterion no axioms
+Threshold.total_suffices no axioms
+Threshold.remaining_suffices no axioms
+Threshold.venues no axioms
+Threshold.restricted no axioms
+Threshold.rising no axioms
+Threshold.ordered no axioms
+Threshold.normalized no axioms
+Threshold.recover_parameter no axioms
+Broken claim 1 rejected
+Broken claim 2 rejected
+Proof and dependency checks passed.
+
+--- Ledger ---
+SHA256 766d89308252fc1d589f01ac569571f75e0caf16e16804efb17424d91ca7d02f
+Daily triples, quantity and two columns in 0..15 4096
+Same public pair + alert, possible request totals at (12,0) with alarm: [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+Two dates. All rules on the finite menu 2187 world/rule runs 78732
+One-day rollover. 0..5 start and five dates 46656
+Rounding tests. days 1..100, quota 0..20, all possible totals: 1062600 [((False, False), 2100), ((True, False), 99000), ((True, True), 961500)]
+Finite tests passed.
+Lean (version 3.42.1, commit 68455b087d87, Release)
+Ledger.indistinguishable no axioms
+Ledger.no_exact no axioms
+Ledger.recover propext
+Ledger.flag_gap no axioms
+Ledger.ceiling propext
+Ledger.threshold propext
+Ledger.down propext
+Ledger.up_drop propext
+Rejected modified text (r.1 - min q r.1) + 0
+Rejected modified text up x d < q ↔ 0 < u
+Rejected modified text x / d < q ↔ 1 < u
+Lean checks passed.
+
+--- Rooms ---
+SHA256 3f508081571e7e188424815bb47a58ff299d02bb9c213fb3861b0cb1e7c8c7cf
+Gu, Lin, Deng | first / second / indices staying
+ABC ACB 0
+ABC BAC 2
+CAB ACB 2
+CAB BAC 1
+With B added in term 2 for Lin: ABC both terms
+All graph pairs 262144 [('both feasible', 61009), ('each separately but not jointly', 72), ('infeasible term', 201135), ('jointly', 22141)]
+(maximum on intersection alone, maximum extendible) and count [((0, 0), 312), ((1, 0), 3492), ((1, 1), 3582), ((2, 0), 3996), ((2, 1), 27486), ((3, 3), 22141)]
+Orbit 18 BC/AC/AB AC/BC/AB
+Orbit 36 BC/AC/AB ABC/AB/AC
+Orbit 18 ABC/AC/AB ABC/AB/AC
+Sample sizes 2..64 (forced displacement) and 5..64 (each may stay).
+Finite tests passed.
+Lean (version 3.42.1, commit 68455b087d87, Release)
+Rooms.all_fixed no axioms
+Rooms.residual_iff no axioms
+Rooms.companion no axioms
+Rooms.shared_only no axioms
+Rooms.vacancy no axioms
+Rejected changed assumption (full : ∀ b,∃ y, g y = b)
+Rejected changed assumption h x = h x)
+Lean checks passed.
+
+--- Routes ---
+SHA256 f89054afa30482d4ce17f5f72e8824be8038efd6568714c60d0a3c1dd280f46f
+Messages 1 full protocols 0 early protocols 0
+Messages 2 full protocols 0 early protocols 12
+Messages 3 full protocols 6 early protocols 156
+Checked 27 assignments of bays to three named controllers.
+Prefix/extension tests n=1..5: 105
+C(6,3,2) 6 optimal sets 30 blocks 456 356 234 134 126 125
+C(7,3,2) upper and pair count lower 7, blocks 123 145 167 246 257 347 356
+Finite tests passed.
+Lean (version 3.42.1, commit 68455b087d87, Release)
+Routes.table classical.choice
+Routes.departure classical.choice
+Routes.postpone no axioms
+Routes.fixed_report no axioms
+Routes.unmerge no axioms
+Routes.rename no axioms
+Routes.separate no axioms
+Routes.no_disjoint no axioms
+Routes.three_reports no axioms
+Routes.not_two no axioms
+Routes.two_early no axioms
+Routes.not_one_early no axioms
+Routes.merger no axioms
+Rejected modification send z = send z ∧ closed z a
+Rejected modification | tt := east
+Rejected modification | north := north
+Lean checks passed.
+
+--- Gate ---
+SHA256 6db05506157bc95d4921c6787fda41f28a4d8cca1558fec425fed9770bc13216
+Reachable monotone wallets checked for 252000 pairs
+Ordered reforms 4000000 [('lost access', 1126830), ('needs free exception', 28085), ('other', 185085), ('vacuous', 2660000)]
+All wallets 3125 always pass latest-departure test 126
+Story departures [[7], [], [4]]
+Finite tests passed.
+Lean (version 3.42.1, commit 68455b087d87, Release)
+Gate.subtract propext
+Gate.latest propext
+Gate.witness propext
+Gate.threshold propext
+Gate.uniform propext
+Gate.delayed no axioms
+Gate.comparison propext
+Gate.empty propext
+Gate.wages propext
+Gate.example_day propext
+Rejected modified source ⟨7,10,3,2,4⟩
+Rejected modified source b.price = 1 ∨ last a ≤ last b
+Rejected modified source (base : valid b)
+Lean checks passed.
+
+--- Window ---
+SHA256 6ac07b741dcb3697c02b8f65bd098f759f2c859732d0899c87a264be98002494
+Profiles 3840 rules 125 triples 480000 [('full', 46438), ('missed by opening tests', 51640), ('other failures', 381922)]
+Ordered rule pairs 15625 [('earlier entry protected', 427), ('impossible baseline', 8125), ('loses at least one', 6173), ('no entry earlier', 900)]
+Finite tests passed.
+Lean (version 3.42.1, commit 68455b087d87, Release)
+Window.pivots no axioms
+Window.ordered no axioms
+Window.hidden no axioms
+Window.universal no axioms
+Window.later no axioms
+Window.comparison propext
+Window.impossible no axioms
+Window.attain no axioms
+Window.tabulate no axioms
+Window.increasing no axioms
+Window.normalize no axioms
+Window.shortcut no axioms
+Window.scale propext
+Rejected modified source t < n → d t < d (t+1) → answer
+Rejected modified source answer a f d 1 ∧ ∀ t
+Rejected modified source q t ≤ r t :=
+Lean checks passed.
+
+--- Relay ---
+SHA256 a5e26f10f996443f3038d44c7613a32b4e06e7c6e78a21e32ba7318253588f22
+Three-file instances (contradiction, avoidable, each only, fixed) 262144 [185344, 65664, 384, 10752]
+Ordered comparisons (neither, each only, both) 262144 [57015, 10840, 194289]
+Losses with an expiring witness over all survivor subsets 60912
+Finite tests passed.
+Lean (version 3.42.1, commit 68455b087d87, Release)
+Relay.carry no axioms
+Relay.extremal no axioms
+Relay.possible no axioms
+Relay.evade classical.choice / propext / quot.sound
+Relay.each classical.choice / propext / quot.sound
+Relay.fixed classical.choice / propext / quot.sound
+Relay.same_start no axioms
+Relay.same_finish no axioms
+Relay.replace_walk no axioms
+Relay.comparison classical.choice / propext / quot.sound
+Relay.fixed_comparison classical.choice / propext / quot.sound
+Relay.earlier no axioms
+Relay.last_minute classical.choice / propext / quot.sound
+Relay.two_rules no axioms
+Relay.gap classical.choice / propext / quot.sound
+Relay.clock classical.choice / propext / quot.sound
+Relay.express classical.choice / propext / quot.sound
+Relay.universal_grant no axioms
+Rejected modified source := r a b ∨ e a b
+Rejected modified source e a b → Walk (Mix r g) a b
+Rejected modified source Fixed p q r g) ↔ Simulates r e g
+Rejected modified source until t) ↔ t < 8
+Lean checks passed.
+
+--- Combined audit ---
+T001 Will.difference PASS no axioms
+T002 Will.abundance PASS no axioms
+T003 Will.formal_change PASS no axioms
+T004 Will.nonmonotone PASS no axioms
+T005 Will.unchanged PASS classical.choice / propext / quot.sound
+T006 Standing.reciprocal PASS no axioms
+T007 Standing.unilateral PASS no axioms
+T008 Standing.thin_domain PASS no axioms
+T009 Standing.total_iff PASS no axioms
+T010 Standing.left_adj PASS no axioms
+T011 Standing.right_adj PASS no axioms
+T012 Standing.criterion PASS no axioms
+T013 Standing.two_files PASS no axioms
+T014 Standing.disclosed_exclusion PASS no axioms
+T015 Title.convey PASS classical.choice / propext / quot.sound
+T016 Title.frame PASS classical.choice / propext / quot.sound
+T017 Title.refusal PASS classical.choice / propext / quot.sound
+T018 Title.consent_gap PASS classical.choice / propext / quot.sound
+T019 Title.double_sale PASS classical.choice / propext / quot.sound
+T020 Title.preserves_validity PASS classical.choice / propext / quot.sound
+T021 Title.commute PASS classical.choice / propext / quot.sound
+T022 Hours.reserved_time PASS no axioms
+T023 Hours.aggregate PASS classical.choice / propext / quot.sound
+T024 Hours.two_shifts PASS no axioms
+T025 Hours.subdivision PASS no axioms
+T026 Hours.split_holders PASS no axioms
+T027 Hours.each_stage PASS no axioms
+T028 Hours.no_permanent PASS no axioms
+T029 Hours.falling PASS no axioms
+T030 Hours.exhaustion PASS no axioms
+T031 Hours.bounded PASS classical.choice / propext / quot.sound
+T032 Hours.changing PASS no axioms
+T033 Assembly.last_start PASS no axioms
+T034 Assembly.extremum PASS no axioms
+T035 Assembly.interval_test PASS no axioms
+T036 Assembly.fragmented PASS no axioms
+T037 Positions.correlate PASS no axioms
+T038 Positions.contrary PASS classical.choice / propext / quot.sound
+T039 Positions.vacuity PASS no axioms
+T040 Positions.live PASS no axioms
+T041 Positions.immunity PASS classical.choice / propext / quot.sound
+T042 Positions.liberty_without_power PASS classical.choice / propext / quot.sound
+T043 Accountability.widen PASS no axioms
+T044 Accountability.difference PASS no axioms
+T045 Accountability.accident PASS no axioms
+T046 Accountability.unseen_excuse PASS no axioms
+T047 Accountability.allowed_without_consent PASS no axioms
+T048 Accountability.two_lives PASS no axioms
+T049 Accountability.consent_incomplete PASS no axioms
+T050 Accountability.scale_gap PASS no axioms
+T051 Household.standing_split PASS no axioms
+T052 Household.rotation PASS no axioms
+T053 Household.anonymous PASS no axioms
+T054 Household.identical_record PASS no axioms
+T055 Household.rotate_with_memory PASS no axioms
+T056 Supply.append PASS no axioms
+T057 Supply.propagate PASS no axioms
+T058 Supply.cut PASS no axioms
+T059 Supply.fixed PASS no axioms
+T060 Supply.dependency_test PASS classical.choice / propext / quot.sound
+T061 Supply.cold PASS no axioms
+T062 Supply.relax PASS no axioms
+T063 Stock.gap PASS no axioms
+T064 Stock.reversal PASS no axioms
+T065 Stock.equal_totals PASS no axioms
+T066 Stock.affluence PASS no axioms
+T067 Stock.expand PASS classical.choice / propext / quot.sound
+T068 Slots.insert_onto PASS classical.choice / propext / quot.sound
+T069 Slots.finite_onto PASS classical.choice / propext / quot.sound
+T070 Slots.shortage PASS classical.choice / propext / quot.sound
+T071 Slots.seed PASS no axioms
+T072 Slots.assign PASS classical.choice / propext / quot.sound
+T073 Slots.blocked PASS classical.choice / propext / quot.sound
+T074 Slots.reach_owner PASS classical.choice / propext / quot.sound
+T075 Slots.extend PASS classical.choice / propext / quot.sound
+T076 Slots.no_shortage PASS classical.choice / propext / quot.sound
+T077 Slots.hall PASS classical.choice / propext / quot.sound
+T078 Slots.single_slot PASS no axioms
+T079 Public.common_plan PASS classical.choice / propext / quot.sound
+T080 Public.public_hall PASS classical.choice / propext / quot.sound
+T081 Public.group_intersection PASS no axioms
+T082 Public.refine_record PASS no axioms
+T083 Public.extra_options PASS no axioms
+T084 Public.full_record PASS no axioms
+T085 Public.lost_record PASS no axioms
+T086 Public.hindsight PASS no axioms
+T087 Public.irrevocable PASS no axioms
+T088 Public.staging PASS no axioms
+T089 Choice.rank_order PASS no axioms
+T090 Choice.profile PASS no axioms
+T091 Choice.impossible PASS no axioms
+T092 Choice.drop_second PASS no axioms
+T093 Choice.drop_first PASS no axioms
+T094 Choice.drop_pareto PASS no axioms
+T095 Voice.preserve PASS no axioms
+T096 Voice.loss PASS no axioms
+T097 Voice.restore PASS no axioms
+T098 Voice.archive_gap PASS no axioms
+T099 Voice.robust PASS classical.choice
+T100 Voice.simple_works PASS no axioms
+T101 Voice.pairs_fail PASS no axioms
+T102 Voice.distinguish PASS no axioms
+T103 History.accumulate PASS no axioms
+T104 History.local_only PASS no axioms
+T105 History.open_horizon PASS no axioms
+T106 History.finite_arrival PASS no axioms
+T107 History.fixed_population PASS no axioms
+T108 History.incomparable PASS no axioms
+T109 History.undecided PASS no axioms
+T110 History.crossing PASS no axioms
+T111 History.sorts PASS no axioms
+T112 History.survivors PASS no axioms
+T113 Renew.largest PASS no axioms
+T114 Renew.policy_iff PASS classical.choice / propext / quot.sound
+T115 Renew.renewed_hall PASS classical.choice / propext / quot.sound
+T116 Renew.same_today PASS no axioms
+T117 Renew.forget_cost PASS no axioms
+T118 Renew.terminal PASS no axioms
+T119 Renew.to_safety PASS no axioms
+T120 Renew.exclude_terminal PASS no axioms
+T121 Renew.repeatable PASS no axioms
+T122 Renew.open_hall PASS classical.choice / propext / quot.sound
+T123 Council.must_meet PASS classical.choice / propext / quot.sound
+T124 Council.sufficient PASS classical.choice / propext / quot.sound
+T125 Council.decision_test PASS classical.choice / propext / quot.sound
+T126 Council.sole_gives_voice PASS classical.choice / propext / quot.sound
+T127 Council.ignoreOne_voiceless PASS classical.choice / propext / quot.sound
+T128 Council.ignoreOne_works PASS classical.choice / propext / quot.sound
+T129 Council.voice_test PASS classical.choice / propext / quot.sound
+T130 Council.guarantee_test PASS classical.choice / propext / quot.sound
+T131 Bench.honours_pairs PASS no axioms
+T132 Bench.no_single PASS classical.choice / propext / quot.sound
+T133 Bench.every_seat PASS no axioms
+T134 Bench.unique_rule PASS no axioms
+T135 Bench.one_result PASS classical.choice / propext / quot.sound
+T136 Hearing.pool PASS no axioms
+T137 Hearing.local_test PASS classical.choice / propext / quot.sound
+T138 Hearing.repeated_test PASS classical.choice / propext / quot.sound
+T139 Records.refine PASS no axioms
+T140 Records.from_guarantee PASS classical.choice / propext / quot.sound
+T141 Records.jointly PASS classical.choice / propext / quot.sound
+T142 Records.separately PASS no axioms
+T143 Records.leak PASS classical.choice / propext / quot.sound
+T144 Records.separate_gain PASS classical.choice / propext / quot.sound
+SD01 SixDays.cross_mill PASS no axioms
+SD02 SixDays.no_separate_mills PASS no axioms
+SD03 SixDays.eight_suffices PASS no axioms
+SD04 SixDays.more_than_eight PASS no axioms
+SD05 SixDays.week_matters PASS no axioms
+SD06 SixDays.day_matters PASS no axioms
+SD07 SixDays.no_separate_days PASS no axioms
+TH01 Threshold.cancel_common PASS no axioms
+TH02 Threshold.comparison PASS no axioms
+TH03 Threshold.necessary PASS no axioms
+TH04 Threshold.sufficient PASS no axioms
+TH05 Threshold.criterion PASS no axioms
+TH06 Threshold.total_suffices PASS no axioms
+TH07 Threshold.remaining_suffices PASS no axioms
+TH08 Threshold.venues PASS no axioms
+TH09 Threshold.restricted PASS no axioms
+TH10 Threshold.rising PASS no axioms
+TH11 Threshold.ordered PASS no axioms
+TH12 Threshold.normalized PASS no axioms
+TH13 Threshold.recover_parameter PASS no axioms
+LD01 Ledger.indistinguishable PASS no axioms
+LD02 Ledger.no_exact PASS no axioms
+LD03 Ledger.recover PASS propext
+LD04 Ledger.flag_gap PASS no axioms
+LD05 Ledger.ceiling PASS propext
+LD06 Ledger.threshold PASS propext
+LD07 Ledger.down PASS propext
+LD08 Ledger.up_drop PASS propext
+RM01 Rooms.all_fixed PASS no axioms
+RM02 Rooms.residual_iff PASS no axioms
+RM03 Rooms.companion PASS no axioms
+RM04 Rooms.shared_only PASS no axioms
+RM05 Rooms.vacancy PASS no axioms
+RT01 Routes.table PASS classical.choice
+RT02 Routes.departure PASS classical.choice
+RT03 Routes.postpone PASS no axioms
+RT04 Routes.fixed_report PASS no axioms
+RT05 Routes.unmerge PASS no axioms
+RT06 Routes.rename PASS no axioms
+RT07 Routes.separate PASS no axioms
+RT08 Routes.no_disjoint PASS no axioms
+RT09 Routes.three_reports PASS no axioms
+RT10 Routes.not_two PASS no axioms
+RT11 Routes.two_early PASS no axioms
+RT12 Routes.not_one_early PASS no axioms
+RT13 Routes.merger PASS no axioms
+GT01 Gate.subtract PASS propext
+GT02 Gate.latest PASS propext
+GT03 Gate.witness PASS propext
+GT04 Gate.threshold PASS propext
+GT05 Gate.uniform PASS propext
+GT06 Gate.delayed PASS no axioms
+GT07 Gate.comparison PASS propext
+GT08 Gate.empty PASS propext
+GT09 Gate.wages PASS propext
+GT10 Gate.example_day PASS propext
+WN01 Window.pivots PASS no axioms
+WN02 Window.ordered PASS no axioms
+WN03 Window.hidden PASS no axioms
+WN04 Window.universal PASS no axioms
+WN05 Window.later PASS no axioms
+WN06 Window.comparison PASS propext
+WN07 Window.impossible PASS no axioms
+WN08 Window.attain PASS no axioms
+WN09 Window.tabulate PASS no axioms
+WN10 Window.increasing PASS no axioms
+WN11 Window.normalize PASS no axioms
+WN12 Window.shortcut PASS no axioms
+WN13 Window.scale PASS propext
+RY01 Relay.carry PASS no axioms
+RY02 Relay.extremal PASS no axioms
+RY03 Relay.possible PASS no axioms
+RY04 Relay.evade PASS classical.choice / propext / quot.sound
+RY05 Relay.each PASS classical.choice / propext / quot.sound
+RY06 Relay.fixed PASS classical.choice / propext / quot.sound
+RY07 Relay.same_start PASS no axioms
+RY08 Relay.same_finish PASS no axioms
+RY09 Relay.replace_walk PASS no axioms
+RY10 Relay.comparison PASS classical.choice / propext / quot.sound
+RY11 Relay.fixed_comparison PASS classical.choice / propext / quot.sound
+RY12 Relay.earlier PASS no axioms
+RY13 Relay.last_minute PASS classical.choice / propext / quot.sound
+RY14 Relay.two_rules PASS no axioms
+RY15 Relay.gap PASS classical.choice / propext / quot.sound
+RY16 Relay.clock PASS classical.choice / propext / quot.sound
+RY17 Relay.express PASS classical.choice / propext / quot.sound
+RY18 Relay.universal_grant PASS no axioms
+231 named theorems accepted with zero errors and zero warnings in the combined run.
+Axiom profiles {'no axioms': 158, 'classical.choice / propext / quot.sound': 54, 'classical.choice': 3, 'propext': 16}
+Checked 144 direct references among named results.
+PASS. Nine files checked separately and together. All recorded dependencies agree.
